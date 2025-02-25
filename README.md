@@ -1,4 +1,4 @@
-# Título do Projeto
+# Vaga Livre
 
 `CURSO: Sistemas de Informação`
 
@@ -6,20 +6,20 @@
 
 `SEMESTRE: 3º`
 
-Descrever resumidamente, em um ou dois parágrafos, o projeto que está sendo desenvolvido.
+Este projeto busca evidenciar quais são os efeitos de um sistema de informação sobre a organização, rastreabilidade e segurança das reservas de vagas de garagem dentro de um condomínio, quando comparado ao método de reservas via WhatsApp.
 
 ## Integrantes
 
-* Nome completo do aluno 1
-* Nome completo do aluno 2
-* Nome completo do aluno 3
-* Nome completo do aluno 4
-* Nome completo do aluno 5
-* Nome completo do aluno 6
+* Andre de Sousa Lopes
+* Carolina Aguiar Figueiredo Pereira
+* Giovanny Lisboa
+* Ivan Abduch
+* Pedro Araujo Gonçalves de Faria
+* Roberta Alves LimaRoberta Alves Lima
 
 ## Orientador
 
-* Nome completo do professor 
+* Joana Gabriela Ribeiro de Souza
 
 # Planejamento
 
