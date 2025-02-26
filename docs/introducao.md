@@ -8,8 +8,7 @@ A expansão demográfica, somada à verticalização das moradias e aumento sign
 
 ## 1.1. Problema
 
-Nesse momento você deve apresentar o problema que a sua aplicação deve resolver. No entanto, não é a hora de comentar sobre a aplicação. 
-Descreva também o contexto em que essa aplicação será usada, se houver: empresa, tecnologias, etc. Novamente, descreva apenas o que de fato existir, pois ainda não é a hora de apresentar requisitos detalhados ou projetos.
+Embora os grupos de WhatsApp sejam uma ferramenta popular para comunicação, sua aplicação na gestão de vagas de estacionamento e garagem apresenta limitações. A natureza dinâmica e desorganizada dessas plataformas dificulta a localização de informações relevantes, como disponibilidade de vagas, resultando em confusão e conflitos. Além disso, a segurança dos dados pessoais compartilhados é um problema, dada a vulnerabilidade do WhatsApp a ataques e vazamentos. Essa situação evidencia a necessidade de uma solução mais estruturada e segura para a gestão de vagas em condomínios e residências.
 
 ## 1.2. Objetivos do trabalho
 
