@@ -15,7 +15,7 @@ Este projeto busca evidenciar quais são os efeitos de um sistema de informaçã
 * Giovanny Lisboa
 * Ivan Abduch
 * Pedro Araujo Gonçalves de Faria
-* Roberta Alves LimaRoberta Alves Lima
+* Roberta Alves Lima
 
 ## Orientador
 
