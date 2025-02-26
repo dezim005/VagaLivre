@@ -12,7 +12,42 @@ Embora os grupos de WhatsApp sejam uma ferramenta popular para comunicação, su
 
 ## 1.2. Objetivos do trabalho
 
-Aqui você deve descrever os objetivos do trabalho indicando que o objetivo geral é desenvolver um software para solucionar o problema apresentado acima. O objetivo geral deve resumir e apresentar a ideia central de um trabalho, descrevendo também a sua finalidade. Os objetivos específicos darão uma maior delimitação ao tema, além de detalhar os processos necessários para a realização do trabalho.
+### Objetivo Geral
+
+Desenvolver e implementar um software inovador para a gestão eficiente de vagas de estacionamento e garagem em condomínios, substituindo a comunicação desorganizada e insegura dos grupos de WhatsApp. O sistema visa otimizar a organização, a rastreabilidade e a segurança do compartilhamento de vagas, promovendo uma melhor experiência para os moradores.
+
+### Objetivos Específicos
+
+#### Levantamento de Requisitos
+
+* Realizar pesquisas e entrevistas com síndicos e moradores para compreender as necessidades e os desafios relacionados ao compartilhamento de vagas.
+* Analisar o uso de grupos de WhatsApp para identificar as principais limitações e os pontos de melhoria.
+* Definir os requisitos funcionais e não funcionais do sistema, garantindo que ele atenda às expectativas dos usuários.
+
+#### Planejamento e Design
+
+* Elaborar um protótipo da interface do usuário, priorizando a usabilidade e a acessibilidade.
+* Definir a arquitetura do sistema, escolhendo as tecnologias e as ferramentas mais adequadas.
+* Criar um plano de projeto detalhado, com cronograma, responsabilidades e recursos necessários.
+
+#### Desenvolvimento e Testes
+
+* Desenvolver a aplicação web, implementando as funcionalidades definidas nos requisitos.
+* Realizar testes unitários, de integração e de sistema para garantir a qualidade e a estabilidade do software.
+* Elaborar um caderno de testes abrangente, documentando os casos de teste e os resultados obtidos.
+
+#### Implementação e Avaliação
+
+* Implementar o sistema em um cenário real, acompanhando o seu funcionamento e coletando feedback dos usuários.
+* Realizar uma análise comparativa entre o sistema proposto e o uso de grupos de WhatsApp, avaliando os benefícios e os impactos da solução.
+* Demonstrar a utilização do sistema para moradores e síndicos.
+* Analisar se todos os requisitos foram atendidos.
+
+#### Documentação e Melhoria Contínua
+
+* Criar a documentação completa do projeto, incluindo manual do usuário, documentação técnica e relatório final.
+* Analisar o funcionamento da aplicação em um cenário real.
+* Utilizar o feedback dos usuários para identificar oportunidades de melhoria e realizar atualizações no sistema.
 
 ## 1.3. Justificativa
 
