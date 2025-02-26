@@ -1,6 +1,9 @@
 # REFERÊNCIAS
 
 [1] Panorama do Censo 2022. Disponível em: <https://censo2022.ibge.gov.br/panorama/>. Acesso em: 25 fev. 2025.
+
 [2] Anuário estatístico do Brasil 2023. Disponível em: https://anuario.ibge.gov.br/2023/servicos/transportes/aeb-2023-tabelas-transportes/22241-frota-nacional-de-veiculos.html. Acesso em: 25 fev. 2025.
+
 [3] AND.ORG.BR, Brasil já tem 1 carro a cada 4 habitantes, diz Denatran, 2022. Disponível em: http://www.and.org.br/brasil-ja-tem-1-carro-a-cada-4-habitantes-diz-denatran/. Acesso em 25 de Fev. de 2025.
+
 [4] LOVIZON, D. O Crescimento dos Condomínios no Brasil: Uma Análise Abrangente. Disponível em: <https://acolweb.com.br/blog/o-crescimento-dos-condominios-no-brasil-uma-analise-abrangente-24>. Acesso em: 25 fev. 2025.
