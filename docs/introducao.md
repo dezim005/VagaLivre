@@ -55,4 +55,4 @@ A gestão de vagas de estacionamento em condomínios, feita atualmente por grupo
 
 ## 1.4. Público alvo
 
-Descreva quem serão as pessoas que usarão a sua aplicação indicando os diferentes perfis. O objetivo aqui não é definir quem serão os clientes ou quais serão os papéis dos usuários na aplicação. A ideia é, dentro do possível, conhecer um pouco mais sobre o perfil dos usuários: conhecimentos prévios, relação com a tecnologia, relações hierárquicas, etc.
+A público-alvo principal é para moradores de condomínios que precisam gerenciar vagas de garagem, seja para compartilhar ou encontrar vagas. Inclui também síndicos que organizam o condomínio. Os usuários usam aplicativos no celular, mas têm diferentes níveis de conhecimento técnico. A aplicação será fácil de usar, segura e organizada para todos.
