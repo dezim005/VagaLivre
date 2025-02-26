@@ -51,7 +51,7 @@ Desenvolver e implementar um software inovador para a gestão eficiente de vagas
 
 ## 1.3. Justificativa
 
-Descreva a importância ou a motivação para trabalhar com esta aplicação que você escolheu. Indique as razões pelas quais você escolheu seus objetivos específicos ou as razões para aprofundar em certos aspectos do software.
+A gestão de vagas de estacionamento em condomínios, feita atualmente por grupos de WhatsApp, é ineficiente. A desorganização e a falta de segurança geram confusão e conflitos entre os moradores. Este projeto visa criar um sistema de informação para otimizar essa gestão, proporcionando organização, segurança e rastreabilidade no compartilhamento de vagas. Com isso, melhoraremos a qualidade de vida dos moradores e demonstraremos a viabilidade de uma solução tecnológica para esse problema comum.
 
 ## 1.4. Público alvo
 
