@@ -1,6 +1,10 @@
 # 1. INTRODUÇÃO
 
-Contextualizar a área de pesquisa do trabalho, apresentando conceitos e dados relacionados antes de apresentar a problemática a ser investigada.
+De acordo com o Instituto Brasileiro de Geografia e Estatística (IBGE), a população do Brasil cresceu 6,45% entre 2010 e 2022, passando de pouco mais de 190 milhões para mais de 203 milhões de habitantes [1]. Aliado ao crescimento populacional, o IBGE também observou um crescimento na frota automotiva superior a 66%, passando de 64.817.974 (IBGE, 2010) para 119.227.657 de veículos (IBGE, 2023) no Brasil [2]. Conforme informações da Associação Nacional dos Detrans [3], o país registra a presença de um carro para cada 4,4 habitantes.
+
+Nos grandes centros urbanos, esse crescimento populacional está diretamente relacionado a um fenômeno de verticalização das moradias, em que casas estão sendo substituídas por edifícios. O IBGE aponta que o número de prédios residenciais cresceu cerca de 320% no país entre 1984 e 2019 [1]. Embora seja difícil determinar o número exato de condomínios no Brasil, a Associação Brasileira de Síndicos e Síndicos Profissionais (ABRASSP) estimou que existem mais de 420 mil síndicos em atividade no país, o que nos dá uma ideia quanto ao número de moradores e dos desafios que envolvem esse cenário [4].
+
+A expansão demográfica, somada à verticalização das moradias e aumento significativo da frota automotiva, gera uma pressão sobre a infraestrutura urbana e tem refletido diretamente na disponibilidade e acesso a vagas de estacionamento, públicas e privadas, especialmente nas grandes cidades.
 
 ## 1.1. Problema
 
