@@ -4,11 +4,16 @@ De acordo com o Instituto Brasileiro de Geografia e Estatística (IBGE), a popul
 
 Nos grandes centros urbanos, esse crescimento populacional está diretamente relacionado a um fenômeno de verticalização das moradias, em que casas estão sendo substituídas por edifícios. O IBGE aponta que o número de prédios residenciais cresceu cerca de 320% no país entre 1984 e 2019 [1]. Embora seja difícil determinar o número exato de condomínios no Brasil, a Associação Brasileira de Síndicos e Síndicos Profissionais (ABRASSP) estimou que existem mais de 420 mil síndicos em atividade no país, o que nos dá uma ideia quanto ao número de moradores e dos desafios que envolvem esse cenário [4].
 
-A expansão demográfica, somada à verticalização das moradias e aumento significativo da frota automotiva, gera uma pressão sobre a infraestrutura urbana e tem refletido diretamente na disponibilidade e acesso a vagas de estacionamento, públicas e privadas, especialmente nas grandes cidades.
+A expansão demográfica, somada à verticalização das moradias e aumento significativo da frota automotiva, gera uma pressão sobre a infraestrutura urbana e tem refletido diretamente na disponibilidade e acesso a vagas de estacionamento em condomínios residenciais. Em muitos condomínios, a quantidade de vagas disponibilizada nem sempre é suficiente para o número de automóveis de residentes e visitantes.
+
+Nesse contexto, nos deparamos com o desafio de controlar e identificar vagas de estacionamento que não estão sendo usadas, por tempo parcial ou integral, para ser disponibilizada a outros moradores como empréstimo, e até mesmo aluguel, em condomínios de alta rotatividade e que a comunicação entre os residentes é limitada e informal, sem monitoramento e regras de utilização.
+
+Diante do exposto, a tecnologia surge como uma solução essencial para otimizar a gestão de vagas de estacionamento nos condomínios [5].
 
 ## 1.1. Problema
 
-Embora os grupos de WhatsApp sejam uma ferramenta popular para comunicação, sua aplicação na gestão de vagas de estacionamento e garagem apresenta limitações. A natureza dinâmica e desorganizada dessas plataformas dificulta a localização de informações relevantes, como disponibilidade de vagas, resultando em confusão e conflitos. Além disso, a segurança dos dados pessoais compartilhados é um problema, dada a vulnerabilidade do WhatsApp a ataques e vazamentos. Essa situação evidencia a necessidade de uma solução mais estruturada e segura para a gestão de vagas em condomínios e residências.
+Condomínios com vagas de garagem de uso indeterminado enfrentam o desafio de listar quais estão disponíveis, uma vez que as vagas são ocupadas de forma aleatória. Sob outra perspectiva, condomínios com vagas determinadas, muitas vezes, não são plenamente utilizadas, criando oportunidades para que os moradores possam negociar o uso de vagas livres entre si. Negociações e empréstimos dessas vagas feitos de forma informal, como ocorre em muitos casos, em conversas pessoais ou em grupos online, desencadeiam desorganização e dificuldade de monitoramento, podendo resultar em conflitos futuros.
+As situações descritas acima evidenciam a necessidade de uma solução tecnológica estruturada e segura que facilite a gestão e a comunicação entre os residentes, otimizando o uso desses espaços.
 
 ## 1.2. Objetivos do trabalho
 
