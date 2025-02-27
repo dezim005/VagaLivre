@@ -13,6 +13,7 @@ Diante do exposto, a tecnologia surge como uma solução essencial para otimizar
 ## 1.1. Problema
 
 Condomínios com vagas de garagem de uso indeterminado enfrentam o desafio de listar quais estão disponíveis, uma vez que as vagas são ocupadas de forma aleatória. Sob outra perspectiva, condomínios com vagas determinadas, muitas vezes, não são plenamente utilizadas, criando oportunidades para que os moradores possam negociar o uso de vagas livres entre si. Negociações e empréstimos dessas vagas feitos de forma informal, como ocorre em muitos casos, em conversas pessoais ou em grupos online, desencadeiam desorganização e dificuldade de monitoramento, podendo resultar em conflitos futuros.
+
 As situações descritas acima evidenciam a necessidade de uma solução tecnológica estruturada e segura que facilite a gestão e a comunicação entre os residentes, otimizando o uso desses espaços.
 
 ## 1.2. Objetivos do trabalho
