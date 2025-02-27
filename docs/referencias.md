@@ -7,3 +7,5 @@
 [3] AND.ORG.BR, Brasil já tem 1 carro a cada 4 habitantes, diz Denatran, 2022. Disponível em: http://www.and.org.br/brasil-ja-tem-1-carro-a-cada-4-habitantes-diz-denatran/. Acesso em 25 de Fev. de 2025.
 
 [4] LOVIZON, D. O Crescimento dos Condomínios no Brasil: Uma Análise Abrangente. Disponível em: <https://acolweb.com.br/blog/o-crescimento-dos-condominios-no-brasil-uma-analise-abrangente-24>. Acesso em: 25 fev. 2025.
+
+[5] referenciar artigo Aplicativo Para Visualização e Negociação de Vagas de Estacionamento de Condomínio Residencial com Visão Computacional. Acesso em 27 fev. 2025.
