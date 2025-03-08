@@ -20,45 +20,22 @@ As situações descritas acima evidenciam a necessidade de uma solução tecnol�
 
 ### Objetivo Geral
 
-Desenvolver e implementar um software inovador para a gestão eficiente de vagas de estacionamento e garagem em condomínios, substituindo a comunicação desorganizada e insegura dos grupos de WhatsApp. O sistema visa otimizar a organização, a rastreabilidade e a segurança do compartilhamento de vagas, promovendo uma melhor experiência para os moradores.
+Desenvolver e implementar um software para a gestão eficiente de vagas de estacionamento e garagem em condomínios, visando otimizar a organização, rastreabilidade e segurança no compartilhamento de vagas, promovendo uma experiência mais satisfatória e prática para os moradores.
 
 ### Objetivos Específicos
 
-#### Levantamento de Requisitos
-
-* Realizar pesquisas e entrevistas com síndicos e moradores para compreender as necessidades e os desafios relacionados ao compartilhamento de vagas.
-* Analisar o uso de grupos de WhatsApp para identificar as principais limitações e os pontos de melhoria.
-* Definir os requisitos funcionais e não funcionais do sistema, garantindo que ele atenda às expectativas dos usuários.
-
-#### Planejamento e Design
-
-* Elaborar um protótipo da interface do usuário, priorizando a usabilidade e a acessibilidade.
-* Definir a arquitetura do sistema, escolhendo as tecnologias e as ferramentas mais adequadas.
-* Criar um plano de projeto detalhado, com cronograma, responsabilidades e recursos necessários.
-
-#### Desenvolvimento e Testes
-
-* Desenvolver a aplicação web, implementando as funcionalidades definidas nos requisitos.
-* Realizar testes unitários, de integração e de sistema para garantir a qualidade e a estabilidade do software.
-* Elaborar um caderno de testes abrangente, documentando os casos de teste e os resultados obtidos.
-
-#### Implementação e Avaliação
-
-* Implementar o sistema em um cenário real, acompanhando o seu funcionamento e coletando feedback dos usuários.
-* Realizar uma análise comparativa entre o sistema proposto e o uso de grupos de WhatsApp, avaliando os benefícios e os impactos da solução.
-* Demonstrar a utilização do sistema para moradores e síndicos.
-* Analisar se todos os requisitos foram atendidos.
-
-#### Documentação e Melhoria Contínua
-
-* Criar a documentação completa do projeto, incluindo manual do usuário, documentação técnica e relatório final.
-* Analisar o funcionamento da aplicação em um cenário real.
-* Utilizar o feedback dos usuários para identificar oportunidades de melhoria e realizar atualizações no sistema.
+* Levantar requisitos funcionais e não funcionais do sistema, por meio de entrevistas com moradores e síndicos, com o objetivo de entender as necessidades e desafios relacionados à gestão de vagas.
+* Elaborar um protótipo de interface de usuário, priorizando usabilidade e acessibilidade, além de definir a arquitetura e tecnologias adequadas para o desenvolvimento do sistema.
+* Desenvolver a aplicação web conforme os requisitos estabelecidos, implementando funcionalidades essenciais para o gerenciamento eficiente das vagas.
+* Realizar testes unitários, de integração e de sistema, utilizando ferramentas automatizadas para garantir a qualidade e a estabilidade do software.
+* Implantar o sistema em um cenário real, coletando feedback dos usuários para avaliar a eficácia da solução implementada.
+* Documentar o processo de desenvolvimento e o uso do sistema, criando um manual do usuário e a documentação técnica necessária para suporte e manutenção.
+* Implementar um processo de melhoria contínua, utilizando o feedback dos usuários para realizar ajustes e atualizações no sistema, garantindo que as necessidades dos moradores sejam atendidas de forma eficaz.
 
 ## 1.3. Justificativa
 
-A gestão de vagas de estacionamento em condomínios, feita atualmente por grupos de WhatsApp, é ineficiente. A desorganização e a falta de segurança geram confusão e conflitos entre os moradores. Este projeto visa criar um sistema de informação para otimizar essa gestão, proporcionando organização, segurança e rastreabilidade no compartilhamento de vagas. Com isso, melhoraremos a qualidade de vida dos moradores e demonstraremos a viabilidade de uma solução tecnológica para esse problema comum.
+A gestão de vagas de estacionamento em condomínios pode ser um grande desafio, especialmente quando realizada por meios informais, como grupos de WhatsApp. Esses métodos podem resultar em desorganização, falta de rastreabilidade e conflitos entre moradores. Este projeto visa desenvolver um software de gestão de vagas que oferece uma solução mais eficiente e estruturada, proporcionando organização, segurança e controle. Com essa plataforma, buscamos melhorar a convivência entre os moradores, tornando o processo mais ágil e transparente, ao mesmo tempo em que demonstramos a viabilidade de uma solução tecnológica e prática para um problema comum em muitos condomínios.
 
 ## 1.4. Público alvo
 
-A público-alvo principal é para moradores de condomínios que precisam gerenciar vagas de garagem, seja para compartilhar ou encontrar vagas. Inclui também síndicos que organizam o condomínio. Os usuários usam aplicativos no celular, mas têm diferentes níveis de conhecimento técnico. A aplicação será fácil de usar, segura e organizada para todos.
+A aplicação foi desenvolvida para moradores de condomínios que precisam gerenciar vagas de garagem, seja para alugar ou encontrar uma vaga livre. Ela atende também aos síndicos, que são responsáveis pela organização do espaço. A plataforma será de fácil uso, mesmo para aqueles com pouca familiaridade com tecnologia, e proporcionará aos síndicos recursos mais avançados para um gerenciamento eficiente. A solução é segura, organizada e adequada às necessidades de todos os usuários.
