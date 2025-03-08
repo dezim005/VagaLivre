@@ -9,3 +9,9 @@
 [4] LOVIZON, D. O Crescimento dos Condomínios no Brasil: Uma Análise Abrangente. Disponível em: <https://acolweb.com.br/blog/o-crescimento-dos-condominios-no-brasil-uma-analise-abrangente-24>. Acesso em: 25 fev. 2025.
 
 [5] BARBOZA, A.A.S., FUNES, M.M. Aplicativo Para Visualização e Negociação de Vagas de Estacionamento de Condomínio Residencial com Visão Computacional. Disponível em: <http://periodicos.unifacef.com.br/resiget/article/view/2913>. Acesso em: 27 fev. 2025.
+
+[6] Computação Urbana da Teoria à Prática: Fundamentos, Aplicações e Desafios. Disponível em: https://arxiv.org/abs/1912.05662. Acesso em 07 mar. 2025.
+
+[7] Sistema para gestão organizacional de vagas de estacionamento utilizando visão computacional. Disponível em: https://repositorio.ifes.edu.br/xmlui/handle/123456789/5496. Acesso em 07 mar. 2025.
+
+[8] Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul. Disponível em: https://repositorio.ifrs.edu.br/bitstream/handle/123456789/1498/1234567891498.pdf?sequence=1&isAllowed=y. Acesso em 07 mar. 2025.
