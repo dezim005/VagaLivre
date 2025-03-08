@@ -8,4 +8,4 @@
 
 [4] LOVIZON, D. O Crescimento dos Condomínios no Brasil: Uma Análise Abrangente. Disponível em: <https://acolweb.com.br/blog/o-crescimento-dos-condominios-no-brasil-uma-analise-abrangente-24>. Acesso em: 25 fev. 2025.
 
-[5] referenciar artigo Aplicativo Para Visualização e Negociação de Vagas de Estacionamento de Condomínio Residencial com Visão Computacional. Acesso em 27 fev. 2025.
+[5] BARBOZA, A.A.S., FUNES, M.M., Aplicativo Para Visualização e Negociação de Vagas de Estacionamento de Condomínio Residencial com Visão Computacional. Disponível em: <http://periodicos.unifacef.com.br/resiget/article/view/2913>. Acesso em 27 fev. 2025.
