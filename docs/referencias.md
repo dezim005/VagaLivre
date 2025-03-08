@@ -15,3 +15,9 @@
 [7] Sistema para gestão organizacional de vagas de estacionamento utilizando visão computacional. Disponível em: https://repositorio.ifes.edu.br/xmlui/handle/123456789/5496. Acesso em 07 mar. 2025.
 
 [8] Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul. Disponível em: https://repositorio.ifrs.edu.br/bitstream/handle/123456789/1498/1234567891498.pdf?sequence=1&isAllowed=y. Acesso em 07 mar. 2025.
+
+[9] JUNQUEIRA, André Luiz. Conflitos em garagens de condomínios. Revista Jus Navigandi, ISSN 1518-4862, Teresina, ano 14, n. 2197, 7 jul. 2009. Disponível em: https://jus.com.br/artigos/13109. Acesso em: 8 mar. 2025.
+
+[10] LENK, Zana. Desafios na gestão de estacionamento em condomínios grandes. Hostpark, 08 fev. 2025. Disponível em: https://hostpark.com.br/2025/02/08/desafios-na-gestao-de-estacionamento-em-condominios-grandes. Acesso em: 25 set. 2025.
+
+[11] CETRO PARK. Tendências Futuras na Gestão de Estacionamentos. Cetro Park, Curitiba, 17 jul. 2024. Disponível em: https://cetropark.com.br/tendencias-futuras-na-gestao-de-estacionamentos/. Acesso em: 8 mar. 2025.
