@@ -25,10 +25,11 @@ Desenvolver um software para a gestão eficiente de vagas de estacionamento e ga
 * Realizar entrevistas com moradores e síndicos para identificar os requisitos funcionais e não funcionais do sistema, compreendendo os desafios e as expectativas em relação à gestão de vagas.
 * Desenvolver um protótipo de interface de usuário intuitivo e acessível, definindo a arquitetura e as tecnologias adequadas para o desenvolvimento do sistema.
 * Implementar as funcionalidades essenciais do sistema, garantindo a eficiência e a usabilidade na gestão das vagas.
+* Desenvolver um sistema que permita aos moradores reservar vagas, compartilhar vagas ociosas, controlar o acesso, gerenciar visitantes e monitorar a disponibilidade de vagas em tempo real.
 
 ## 1.3. Justificativa
 
-A gestão de vagas de estacionamento em condomínios apresenta desafios significativos, especialmente quando conduzida por meios informais, como grupos de WhatsApp. Tais métodos frequentemente resultam em desorganização, falta de rastreabilidade e conflitos entre moradores. Este projeto propõe o desenvolvimento de um software de gestão de vagas como uma solução mais eficiente e estruturada, visando proporcionar organização, segurança e controle. A plataforma busca aprimorar a convivência entre os moradores, otimizando o processo e tornando-o mais ágil e transparente. Adicionalmente, o projeto demonstra a viabilidade de uma solução tecnológica e prática para um problema comum em muitos condomínios.
+A gestão de vagas de estacionamento em condomínios apresenta desafios significativos, especialmente quando conduzida por meios informais, como grupos de WhatsApp. Tais métodos frequentemente resultam em desorganização, falta de rastreabilidade e conflitos entre moradores. Este projeto propõe o desenvolvimento de um software de gestão de vagas como uma solução mais eficiente e estruturada, visando proporcionar organização, segurança e controle. Ao oferecer uma plataforma intuitiva e de fácil acesso, o aplicativo permitirá que os moradores reservem vagas com antecedência, compartilhem espaços ociosos de forma segura e acompanhem a utilização do estacionamento em tempo real. Essa praticidade se traduz em diversos benefícios para a comunidade condominial. Em suma, o software de gestão de vagas não apenas organiza o estacionamento, mas também promove uma melhor qualidade de vida para os moradores, tornando o dia a dia no condomínio mais prático, seguro e harmonioso.
 
 ## 1.4. Público alvo
 
