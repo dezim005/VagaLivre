@@ -22,8 +22,12 @@ O SCCA não fornece nenhuma forma de avaliação de alunos, pagamento de parcela
 |--------------------|------------------------------------|----------------------------------------|
 |1	| Facilidade no cadastro de dados |	Essencial |
 |2 | Facilidade na recuperação de informações | Essencial | 
-|3 | Segurança no cadastro de matrículas | Essencial | 
-|4	| Melhoria na comunicação com os alunos	| Recomendável | 
+|3 | Segurança no cadastro de vagas de um condomínio | Essencial | 
+|4	| Formalização do empréstimo/locação de vagas de estacionamento de um condomínio	| Essencial | 
+|5	| Facilidade na busca de vagas de estacionamento disponíveis em um condomínio	| Recomendado |  
+|6	| Facilidade na escolha de condomínios de suas propriedades	| Recomendado | 
+|7	| Facilidade em gerar renda extra com a locação de vagas de sua propriedade	| Desejável | 
+|8	| Facilidade na comunicação entre os usuários envolvidos no processo de locação	| Desejável | 
 
 ## 3.3 Descrição geral do produto
 
