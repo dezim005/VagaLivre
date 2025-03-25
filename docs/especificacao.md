@@ -31,10 +31,13 @@ O SCCA não fornece nenhuma forma de avaliação de alunos, pagamento de parcela
 
 | Código | Requisito Funcional (Funcionalidade) | Descrição |
 |--------------------|------------------------------------|----------------------------------------|
-| RF1 | Gerenciar Curso de Aperfeiçoamento |	Processamento de Inclusão, Alteração, Exclusão e Consulta de Cursos de Aperfeiçoamento |
-| RF2 |	Gerenciar Professor	| Processamento de Inclusão, Alteração, Exclusão e Consulta de professores |
-| RF3	| Gerenciar Matrícula |	Processamento de Inclusão, Alteração, Exclusão e Consulta de Matrículas de alunos em Cursos de Aperfeiçoamento |
-| ... |	...	| ... |
+| RF1 | O sistema deve permitir o cadastro de vagas disponíveis pelo usuário locador |
+| RF2 |	O sistema deve permitir a locação de uma vaga pelo usuário locatário |
+| RF3	| A aplicação deve permitir que o locador defina datas e horários disponíveis de suas vagas de garagem |
+| RF4	| O síndico deve cadastrar todos os moradores do seu condomínio |
+| RF5	| O síndico deve visualizar as transações dos moradores de seu condomínio |
+| RF6	| A portaria deverá registrar ocorrências e notificar o síndico responsável |
+
 
 ### 3.3.2 Requisitos Não Funcionais
 
