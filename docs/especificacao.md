@@ -49,9 +49,11 @@ O SCCA não fornece nenhuma forma de avaliação de alunos, pagamento de parcela
 
 | Ator | Descrição |
 |--------------------|------------------------------------|
-| Coordenador |	Usuário gerente do sistema responsável pelo cadastro e manutenção de cursos de aperfeiçoamento. Possui acesso geral ao sistema. |
-| Secretaria |	Usuário responsável por registros de alunos, professores, turmas e gerência de matrículas. |
-| ... |	... |	... |
+| Locador |	Responsável pelo registro e gestão de vagas de estacionamento de sua propriedade. Possui acesso restrito ao seu condomínio. |
+| Locatário |	Responsável pelo registro de interesse em alugar vagas de estacionamento que não sejam de sua propriedade. Possui acesso restrito ao seu condomínio. |
+| Portaria | Responsável pelo registro de ocorrências e monitoramento das locações. Possui acesso restrito ao seu condomínio. |
+| Síndico | Responsável pelo registro de usuários, ocorrências e monitoramento das locações. Possui acesso restrito ao seu condomínio. |
+| Administrador | Responsável pela gestão do sistema, incluindo o cadastro e manutenção de locações e condomínios. Possui acesso completo ao sistema. |
 
 ## 3.4 Modelagem do Sistema
 
