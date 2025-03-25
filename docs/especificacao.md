@@ -22,8 +22,12 @@ O SCCA não fornece nenhuma forma de avaliação de alunos, pagamento de parcela
 |--------------------|------------------------------------|----------------------------------------|
 |1	| Facilidade no cadastro de dados |	Essencial |
 |2 | Facilidade na recuperação de informações | Essencial | 
-|3 | Segurança no cadastro de matrículas | Essencial | 
-|4	| Melhoria na comunicação com os alunos	| Recomendável | 
+|3 | Segurança no cadastro de vagas de um condomínio | Essencial | 
+|4	| Formalização do empréstimo/locação de vagas de estacionamento de um condomínio	| Essencial | 
+|5	| Facilidade na busca de vagas de estacionamento disponíveis em um condomínio	| Recomendado |  
+|6	| Facilidade na escolha de condomínios de suas propriedades	| Recomendado | 
+|7	| Facilidade em gerar renda extra com a locação de vagas de sua propriedade	| Desejável | 
+|8	| Facilidade na comunicação entre os usuários envolvidos no processo de locação	| Desejável | 
 
 ## 3.3 Descrição geral do produto
 
@@ -43,18 +47,28 @@ O SCCA não fornece nenhuma forma de avaliação de alunos, pagamento de parcela
 
 | Código | Requisito Não Funcional (Restrição) |
 |--------------------|------------------------------------|
-| RNF1 | O ambiente operacional a ser utilizado é o Windows XP. |
-| RNF2 | O sistema deverá executar em um computador configurado com uma impressora de tecnologia laser ou de jato de tinta, a ser usada para impressão dos relatórios. |
-| RNF3 |	Segurança	O produto deve restringir o acesso por meio de senhas individuais para o usuário. |
-| ... |	... |	... |
+| RNF1 | O sistema deve responder uma solicitação de pesquisa de vaga em até 2 segundos |
+| RNF2 |	O sistema deve ser capaz de processar até 2.000 solicitações simultâneas de usuários sem apresentar perda significativa de desempenho |
+| RNF3 |	O sistema deve ser escalável para suportar o crescimento de usuários e condomínios sem apresentar perda significativa de desempenho |
+| RNF4 |	O sistema deve implementar autenticação protegida por senhas de no mínimo 8 caractéres e com no mínimo um caractér especial |
+| RNF5 |	O sistema deve garantir que cada usuário tenha acesso apenas aos dados e funcionalidades relevantes para sua função |
+| RNF6 |	O sistema deve fornecer mensagens claras e úteis para o usuário, como confirmações de ações e erros, com instruções para correção |
+| RNF7 |	O sistema deve possuir uma interface de fácil navegação e com prioridade para a versão mobile  |
+| RNF8 |	O sistema deve realizar backups automáticos diários e garantir que dados possam ser recuperados em caso de falha. |
+| RNF9 |	O sistema deve permitir a implementação de atualizações e correções de bugs sem interrupções significativas no serviço. |
+| RNF10 |	O sistema deve manter logs detalhados de erros e eventos importantes para análise de desempenho e segurança. |
+| RNF11 |	O sistema deve ser compatível com diversos dispositivos (desktop, tablet e smartphones) e navegadores (Chrome, Firefox, Safari, Edge). |
+
 
 ### 3.3.3 Usuários 
 
 | Ator | Descrição |
 |--------------------|------------------------------------|
-| Coordenador |	Usuário gerente do sistema responsável pelo cadastro e manutenção de cursos de aperfeiçoamento. Possui acesso geral ao sistema. |
-| Secretaria |	Usuário responsável por registros de alunos, professores, turmas e gerência de matrículas. |
-| ... |	... |	... |
+| Locador |	Responsável pelo registro e gestão de vagas de estacionamento de sua propriedade. Possui acesso restrito ao seu condomínio. |
+| Locatário |	Responsável pelo registro de interesse em alugar vagas de estacionamento que não sejam de sua propriedade. Possui acesso restrito ao seu condomínio. |
+| Portaria | Responsável pelo registro de ocorrências e monitoramento das locações. Possui acesso restrito ao seu condomínio. |
+| Síndico | Responsável pelo registro de usuários, ocorrências e monitoramento das locações. Possui acesso restrito ao seu condomínio. |
+| Administrador | Responsável pela gestão do sistema, incluindo o cadastro e manutenção de locações e condomínios. Possui acesso completo ao sistema. |
 
 ## 3.4 Modelagem do Sistema
 
