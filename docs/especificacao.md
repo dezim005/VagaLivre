@@ -1,21 +1,20 @@
 # 3. DOCUMENTO DE ESPECIFICAÇÃO DE REQUISITOS DE SOFTWARE
 
-Nesta parte do trabalho você deve detalhar a documentação dos requisitos do sistema proposto de acordo com as seções a seguir. Ressalta-se que aqui é utilizado como exemplo um sistema de gestão de cursos de aperfeiçoamento.
 
 ## 3.1 Objetivos deste documento
-Descrever e especificar as necessidades dos moradores e síndicos de condomínios que devem ser atendidas pelo projeto Vaga Livre
+Descrever e especificar as necessidades dos moradores e síndicos de condomínios que devem ser atendidas pelo projeto Vaga Livre.
 
 ## 3.2 Escopo do produto
 
 ### 3.2.1 Nome do produto e seus componentes principais
-O produto será denominado Vaga Livre. Ele terá diversos componentes (módulos) para atender às funcionalidades de gestão de vagas, incluindo:
+O produto será denominado Vaga Livre. Ele terá diversos componentes (módulos) para atender às funcionalidades de gestão de vagas de estacionamento, incluindo:
 * Módulo de Cadastro de Usuários (Moradores e Síndicos)
 * Módulo de Cadastro e Gerenciamento de Vagas
 * Módulo de Reserva de Vagas
 * Módulo de Notificações e Comunicação
 
 ### 3.2.2 Missão do produto
-Facilitar a gestão eficiente e transparente das vagas de estacionamento em condomínios, otimizando a organização, a comunicação entre moradores e síndicos, e a utilização do espaço disponível.
+Facilitar a gestão e transparência de reservas das vagas de estacionamento em condomínios, otimizando a organização, a comunicação entre moradores e síndicos, e a utilização do espaço disponível de forma eficiente.
 
 ### 3.2.3 Limites do produto
 O Vaga Livre não se responsabiliza por:
