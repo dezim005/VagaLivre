@@ -1,6 +1,6 @@
 # 1. INTRODUÇÃO
 
-De acordo com o Instituto Brasileiro de Geografia e Estatística (IBGE), a população do Brasil cresceu 6,45% entre 2010 e 2022, passando de pouco mais de 190 milhões para mais de 203 milhões de habitantes [1]. Aliado ao crescimento populacional, o IBGE também observou um crescimento na frota automotiva superior a 66%, passando de 64.817.974 (IBGE, 2010) para 119.227.657 de veículos (IBGE, 2023) no Brasil [2]. Conforme informações da Associação Nacional dos Detrans [3], o país registra a presença de um carro para cada 4,4 habitantes.
+De acordo com o Instituto Brasileiro de Geografia e Estatística (IBGE), a população do Brasil cresceu 6,45% entre 2010 e 2022, passando de pouco mais de 190 milhões para mais de 203 milhões de habitantes [1]. Aliado ao crescimento populacional, o IBGE também observou um crescimento na frota automotiva superior a 66%, passando de 64.817.974 para 119.227.657 de veículos no Brasil, entre 2010 e 2023 [2]. Conforme informações da Associação Nacional dos Detrans [3], o país registra a presença de um carro para cada 4,4 habitantes.
 
 Nos grandes centros urbanos, esse crescimento populacional está diretamente relacionado a um fenômeno de verticalização das moradias, em que casas estão sendo substituídas por edifícios. O IBGE aponta que o número de prédios residenciais cresceu cerca de 320% no país entre 1984 e 2019 [1]. Embora seja difícil determinar o número exato de condomínios no Brasil, a Associação Brasileira de Síndicos e Síndicos Profissionais (ABRASSP) estimou que existem mais de 420 mil síndicos em atividade no país, o que nos dá uma ideia quanto ao número de moradores e dos desafios que envolvem esse cenário [4].
 
@@ -24,7 +24,7 @@ Desenvolver um software para a gestão eficiente de vagas de estacionamento e ga
 
 * Realizar entrevistas com moradores e síndicos para identificar os requisitos funcionais e não funcionais do sistema, compreendendo os desafios e as expectativas em relação à gestão de vagas.
 * Desenvolver um protótipo de interface de usuário intuitivo e acessível, definindo a arquitetura e as tecnologias adequadas para o desenvolvimento do sistema.
-* Implementar as funcionalidades essenciais do sistema, garantindo a eficiência e a usabilidade na gestão das vagas.
+* Implementar as funcionalidades essenciais do sistema, garantindo a eficiência e a usabilidade na gestão das vagas, como sistema de reserva de vagas com confirmação, cancelamento e ferramenta para compartilhamento de vagas com definição de horários.
 * Desenvolver um sistema que permita aos moradores reservar vagas, compartilhar vagas ociosas, controlar o acesso, gerenciar visitantes e monitorar a disponibilidade de vagas em tempo real.
 
 ## 1.3. Justificativa
