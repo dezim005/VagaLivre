@@ -20,7 +20,7 @@ Facilitar a gestão e transparência de reservas das vagas de estacionamento em 
 O Vaga Livre não se responsabiliza por:
 
 * A segurança física dos veículos estacionados, que é de responsabilidade do condomínio.
-* A resolução de conflitos diretos entre moradores que não sejam mediados pela plataforma.
+* A resolução de conflitos diretos entre moradores.
 * A gestão de vagas em áreas externas ao condomínio ou em outras propriedades.
 
 ### 3.2.4 Benefícios do produto
@@ -28,10 +28,10 @@ O Vaga Livre não se responsabiliza por:
 |  | Benefício | Valor para o Cliente |
 |--------------------|------------------------------------|----------------------------------------|
 |1	| Facilidade no cadastro de dados |	Essencial |
-|2 | Facilidade na recuperação de informações | Essencial | 
+|2 | Facilidade na recuperação de informações | Recomendado | 
 |3 | Segurança no cadastro de vagas de um condomínio | Essencial | 
 |4	| Formalização do empréstimo/locação de vagas de estacionamento de um condomínio	| Essencial | 
-|5	| Facilidade na busca de vagas de estacionamento disponíveis em um condomínio	| Recomendado |  
+|5	| Facilidade na busca de vagas de estacionamento disponíveis em um condomínio	| Essencial |  
 |6	| Facilidade na escolha de condomínios de suas propriedades	| Recomendado | 
 |7	| Facilidade em gerar renda extra com a locação de vagas de sua propriedade	| Desejável | 
 |8	| Facilidade na comunicação entre os usuários envolvidos no processo de locação	| Desejável | 
