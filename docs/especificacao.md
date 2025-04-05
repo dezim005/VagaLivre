@@ -60,18 +60,17 @@ O Vaga Livre não se responsabiliza por:
 
 | Código | Requisito Não Funcional (Restrição) |
 |--------------------|------------------------------------|
-| RNF1 | O sistema deve responder a pesquisas de vagas em até 2 segundos |
-| RNF2 |	O sistema deve suportar até 2.000 solicitações simultâneas sem perda de desempenho |
-| RNF3 |	O sistema deve ser escalável para suportar o crescimento de usuários e condomínios |
-| RNF4 |	O sistema deve implementar autenticação segura com senhas complexas |
-| RNF5 |	O sistema deve garantir acesso restrito a dados e funcionalidades por tipo de usuário |
-| RNF6 |	O sistema deve fornecer mensagens claras e instruções para o usuário |
+| RNF1 | O sistema deve responder uma solicitação de pesquisa de vaga em até 2 segundos |
+| RNF2 |	O sistema deve ser capaz de processar até 2.000 solicitações simultâneas de usuários sem apresentar perda significativa de desempenho |
+| RNF3 |	O sistema deve ser escalável para suportar o crescimento de usuários e condomínios sem apresentar perda significativa de desempenho |
+| RNF4 |	O sistema deve implementar autenticação protegida por senhas de no mínimo 8 caractéres e com no mínimo um caractér especial |
+| RNF5 |	O sistema deve garantir que cada usuário tenha acesso apenas aos dados e funcionalidades relevantes para seu papel |
+| RNF6 |	O sistema deve fornecer mensagens claras e úteis para o usuário, como confirmações de ações e erros, com instruções para correção |
 | RNF7 |	O sistema deve ter interface intuitiva e priorizar a versão mobile  |
-| RNF8 |	O sistema deve realizar backups automáticos diários e permitir recuperação de dados |
-| RNF9 |	O sistema deve permitir atualizações sem interrupções significativas |
-| RNF10 |	O sistema deve manter logs detalhados para análise de desempenho e segurança |
-| RNF11 |	O sistema deve ser compatível com dispositivos e navegadores diversos |
-| RNF12 |	O sistema deve garantir a segurança dos dados dos usuários |
+| RNF8 |	O sistema deve realizar backups automáticos diários e garantir que dados possam ser recuperados em caso de falha. |
+| RNF9 |	O sistema deve permitir a implementação de atualizações e correções de bugs sem interrupções significativas no serviço. |
+| RNF10 |	O sistema deve manter logs detalhados de erros e eventos importantes para análise de desempenho e segurança. |
+| RNF11 |	O sistema deve ser compatível com diversos dispositivos (desktop, tablet e smartphones) e navegadores (Chrome, Firefox, Safari, Edge). |
 
 
 ### 3.3.3 Usuários 
