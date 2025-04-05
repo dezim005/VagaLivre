@@ -40,20 +40,20 @@ O Vaga Livre não se responsabiliza por:
 
 ### 3.3.1 Requisitos Funcionais
 
-| Código | Requisito Funcional (Funcionalidade) | Descrição |
-|--------------------|------------------------------------|----------------------------------------|
-| RF1 | O morador deve poder cadastrar suas vagas disponíveis para locação | O sistema deve permitir que o morador cadastre suas vagas, incluindo informações como número, tipo e localização.
-| RF2 |	O morador deve poder visualizar e reservar vagas disponíveis para locação | O sistema deve permitir que o morador visualize as vagas disponíveis, filtre por critérios e reserve uma vaga.
-| RF3	| O morador deve poder definir a disponibilidade de suas vagas para locação | O sistema deve permitir que o morador defina a disponibilidade da vaga em um calendário, com horários e recorrência.
-| RF4	| O síndico deve poder cadastrar e gerenciar os moradores do condomínio | O sistema deve permitir que o síndico cadastre e gerencie informações dos moradores, incluindo dados do veículo e número da vaga.
-| RF5	| O síndico deve poder visualizar o histórico de locações | O sistema deve permitir que o síndico visualize um histórico de locações, com filtros por morador e período.
-| RF6	| O síndico deve receber notificações de ocorrências registradas pelos moradores | O sistema deve permitir que os moradores registrem ocorrências e enviem notificações ao síndico.
-| RF7	| O síndico deve poder gerar relatórios de uso das vagas | O sistema deve gerar relatórios com dados de uso das vagas para o síndico.
-| RF8	| O sistema deve permitir o cadastro e login de moradores e síndicos | O sistema deve permitir que moradores e síndicos criem contas com informações pessoais e façam login de forma segura.
-| RF9	| O sistema deve permitir o cadastro de condomínios | O sistema deve permitir que o síndico cadastre informações do condomínio, como nome, endereço e número de vagas.
-| RF10	| O morador deve poder gerenciar sua conta | O sistema deve permitir que o morador edite suas informações pessoais, altere senha e visualize seu histórico de locações.
-| RF11	| O morador deve poder visualizar as vagas disponíveis e ocupadas em tempo real | O sistema deve exibir um mapa ou lista das vagas, indicando quais estão disponíveis e quais estão ocupadas.
-| RF12	| O sistema deve atualizar a disponibilidade das vagas automaticamente | O sistema deve atualizar a disponibilidade das vagas em tempo real, com base nas reservas e ocupações registradas.
+| Código | Requisito Funcional (Funcionalidade) | Descrição | Prioridade |
+|--------------------|------------------------------------|----------------------------------------|--------|
+| RF1 | O morador deve poder cadastrar suas vagas disponíveis para locação | O sistema deve permitir que o morador cadastre suas vagas, incluindo informações como número, tipo e localização. | Alta
+| RF2 |	O morador deve poder visualizar e reservar vagas disponíveis para locação | O sistema deve permitir que o morador visualize as vagas disponíveis, filtre por critérios e reserve uma vaga. | Alta
+| RF3	| O morador deve poder definir a disponibilidade de suas vagas para locação | O sistema deve permitir que o morador defina a disponibilidade da vaga em um calendário, com horários e recorrência. | Alta
+| RF4	| O síndico deve poder cadastrar e gerenciar os moradores do condomínio | O sistema deve permitir que o síndico cadastre e gerencie informações dos moradores, incluindo dados do veículo e número da vaga. | Alta
+| RF5	| O síndico deve poder visualizar o histórico de locações | O sistema deve permitir que o síndico visualize um histórico de locações, com filtros por morador e período. | Média
+| RF6	| O síndico deve receber notificações de ocorrências registradas pelos moradores | O sistema deve permitir que os moradores registrem ocorrências e enviem notificações ao síndico. | Média
+| RF7	| O síndico deve poder gerar relatórios de uso das vagas | O sistema deve gerar relatórios com dados de uso das vagas para o síndico. | Baixa
+| RF8	| O sistema deve permitir o cadastro e login de moradores e síndicos | O sistema deve permitir que moradores e síndicos criem contas com informações pessoais e façam login de forma segura. | Alta
+| RF9	| O sistema deve permitir o cadastro de condomínios | O sistema deve permitir que o síndico cadastre informações do condomínio, como nome, endereço e número de vagas. | Alta
+| RF10	| O morador deve poder gerenciar sua conta | O sistema deve permitir que o morador edite suas informações pessoais, altere senha e visualize seu histórico de locações. | Alta
+| RF11	| O morador deve poder visualizar as vagas disponíveis e ocupadas em tempo real | O sistema deve exibir um mapa ou lista das vagas, indicando quais estão disponíveis e quais estão ocupadas. | Média
+| RF12	| O sistema deve atualizar a disponibilidade das vagas automaticamente | O sistema deve atualizar a disponibilidade das vagas em tempo real, com base nas reservas e ocupações registradas. | Alta
 
 
 ### 3.3.2 Requisitos Não Funcionais
