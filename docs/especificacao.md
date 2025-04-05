@@ -42,40 +42,44 @@ O Vaga Livre não se responsabiliza por:
 
 | Código | Requisito Funcional (Funcionalidade) | Descrição |
 |--------------------|------------------------------------|----------------------------------------|
-| RF1 | O sistema deve permitir o cadastro de vagas disponíveis pelo usuário locador |
-| RF2 |	O sistema deve permitir a locação de uma vaga pelo usuário locatário |
-| RF3	| A aplicação deve permitir que o locador defina datas e horários disponíveis de suas vagas de garagem |
-| RF4	| O síndico deve cadastrar todos os moradores do seu condomínio |
-| RF5	| O síndico deve visualizar as transações dos moradores de seu condomínio |
-| RF6	| A portaria deverá registrar ocorrências e notificar o síndico responsável |
+| RF1 | O morador deve poder cadastrar suas vagas disponíveis para locação | O sistema deve permitir que o morador cadastre suas vagas, incluindo informações como número, tipo e localização.
+| RF2 |	O morador deve poder visualizar e reservar vagas disponíveis para locação | O sistema deve permitir que o morador visualize as vagas disponíveis, filtre por critérios e reserve uma vaga.
+| RF3	| O morador deve poder definir a disponibilidade de suas vagas para locação | O sistema deve permitir que o morador defina a disponibilidade da vaga em um calendário, com horários e recorrência.
+| RF4	| O síndico deve poder cadastrar e gerenciar os moradores do condomínio | O sistema deve permitir que o síndico cadastre e gerencie informações dos moradores, incluindo dados do veículo e número da vaga.
+| RF5	| O síndico deve poder visualizar o histórico de locações | O sistema deve permitir que o síndico visualize um histórico de locações, com filtros por morador e período.
+| RF6	| O síndico deve receber notificações de ocorrências registradas pelos moradores | O sistema deve permitir que os moradores registrem ocorrências e enviem notificações ao síndico.
+| RF7	| O síndico deve poder gerar relatórios de uso das vagas | O sistema deve gerar relatórios com dados de uso das vagas para o síndico.
+| RF8	| O sistema deve permitir o cadastro e login de moradores e síndicos | O sistema deve permitir que moradores e síndicos criem contas com informações pessoais e façam login de forma segura.
+| RF9	| O sistema deve permitir o cadastro de condomínios | O sistema deve permitir que o síndico cadastre informações do condomínio, como nome, endereço e número de vagas.
+| RF10	| O morador deve poder gerenciar sua conta | O sistema deve permitir que o morador edite suas informações pessoais, altere senha e visualize seu histórico de locações.
+| RF11	| O morador deve poder visualizar as vagas disponíveis e ocupadas em tempo real | O sistema deve exibir um mapa ou lista das vagas, indicando quais estão disponíveis e quais estão ocupadas.
+| RF12	| O sistema deve atualizar a disponibilidade das vagas automaticamente | O sistema deve atualizar a disponibilidade das vagas em tempo real, com base nas reservas e ocupações registradas.
 
 
 ### 3.3.2 Requisitos Não Funcionais
 
 | Código | Requisito Não Funcional (Restrição) |
 |--------------------|------------------------------------|
-| RNF1 | O sistema deve responder uma solicitação de pesquisa de vaga em até 2 segundos |
-| RNF2 |	O sistema deve ser capaz de processar até 2.000 solicitações simultâneas de usuários sem apresentar perda significativa de desempenho |
-| RNF3 |	O sistema deve ser escalável para suportar o crescimento de usuários e condomínios sem apresentar perda significativa de desempenho |
-| RNF4 |	O sistema deve implementar autenticação protegida por senhas de no mínimo 8 caractéres e com no mínimo um caractér especial |
-| RNF5 |	O sistema deve garantir que cada usuário tenha acesso apenas aos dados e funcionalidades relevantes para sua função |
-| RNF6 |	O sistema deve fornecer mensagens claras e úteis para o usuário, como confirmações de ações e erros, com instruções para correção |
-| RNF7 |	O sistema deve possuir uma interface de fácil navegação e com prioridade para a versão mobile  |
-| RNF8 |	O sistema deve realizar backups automáticos diários e garantir que dados possam ser recuperados em caso de falha. |
-| RNF9 |	O sistema deve permitir a implementação de atualizações e correções de bugs sem interrupções significativas no serviço. |
-| RNF10 |	O sistema deve manter logs detalhados de erros e eventos importantes para análise de desempenho e segurança. |
-| RNF11 |	O sistema deve ser compatível com diversos dispositivos (desktop, tablet e smartphones) e navegadores (Chrome, Firefox, Safari, Edge). |
+| RNF1 | O sistema deve responder a pesquisas de vagas em até 2 segundos |
+| RNF2 |	O sistema deve suportar até 2.000 solicitações simultâneas sem perda de desempenho |
+| RNF3 |	O sistema deve ser escalável para suportar o crescimento de usuários e condomínios |
+| RNF4 |	O sistema deve implementar autenticação segura com senhas complexas |
+| RNF5 |	O sistema deve garantir acesso restrito a dados e funcionalidades por tipo de usuário |
+| RNF6 |	O sistema deve fornecer mensagens claras e instruções para o usuário |
+| RNF7 |	O sistema deve ter interface intuitiva e priorizar a versão mobile  |
+| RNF8 |	O sistema deve realizar backups automáticos diários e permitir recuperação de dados |
+| RNF9 |	O sistema deve permitir atualizações sem interrupções significativas |
+| RNF10 |	O sistema deve manter logs detalhados para análise de desempenho e segurança |
+| RNF11 |	O sistema deve ser compatível com dispositivos e navegadores diversos |
+| RNF12 |	O sistema deve garantir a segurança dos dados dos usuários |
 
 
 ### 3.3.3 Usuários 
 
 | Ator | Descrição |
 |--------------------|------------------------------------|
-| Locador |	Responsável pelo registro e gestão de vagas de estacionamento de sua propriedade. Possui acesso restrito ao seu condomínio. |
-| Locatário |	Responsável pelo registro de interesse em alugar vagas de estacionamento que não sejam de sua propriedade. Possui acesso restrito ao seu condomínio. |
-| Portaria | Responsável pelo registro de ocorrências e monitoramento das locações. Possui acesso restrito ao seu condomínio. |
-| Síndico | Responsável pelo registro de usuários, ocorrências e monitoramento das locações. Possui acesso restrito ao seu condomínio. |
-| Administrador | Responsável pela gestão do sistema, incluindo o cadastro e manutenção de locações e condomínios. Possui acesso completo ao sistema. |
+| Morador |	Responsável por cadastrar, gerenciar e alugar vagas, além de se comunicar com outros moradores. |
+| Síndico |	Responsável por gerenciar os moradores, visualizar transações, receber notificações e gerar relatórios. |
 
 ## 3.4 Modelagem do Sistema
 
