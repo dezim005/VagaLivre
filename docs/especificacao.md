@@ -83,7 +83,7 @@ O Vaga Livre não se responsabiliza por:
 ## 3.4 Modelagem do Sistema
 
 ### 3.4.1 Diagrama de Casos de Uso
-Como observado no diagrama de casos de uso da Figura 1, a secretária poderá gerenciar as matrículas e professores no sistema, enquanto o coordenador, além dessas funções, poderá gerenciar os cursos de aperfeiçoamento.
+O diagrama de casos de uso ilustra as interações entre os atores (moradores e síndicos) e o sistema Vaga Livre.
 
 #### Figura 1: Diagrama de Casos de Uso do Sistema.
 
@@ -93,50 +93,116 @@ Como observado no diagrama de casos de uso da Figura 1, a secretária poderá ge
 
 Cada caso de uso deve ter a sua descrição representada nesta seção. Exemplo:
 
-#### Gerenciar Professor (CSU01)
+#### Gerenciar Vagas (CSU01)
 
-Sumário: A Secretária realiza a gestão (inclusão, remoção, alteração e consulta) dos dados sobre professores.
+Sumário: O Síndico gerencia as vagas do condomínio, incluindo cadastro, edição e visualização.
 
-Ator Primário: Secretária.
+Ator Primário: Síndico.
 
-Ator Secundário: Coordenador.
-
-Pré-condições: A Secretária deve ser validada pelo Sistema.
+Pré-condições: O Síndico deve estar autenticado no sistema.
 
 Fluxo Principal:
 
-1) 	A Secretária requisita manutenção de professores.
-2) 	O Sistema apresenta as operações que podem ser realizadas: inclusão de um novo professor, alteração de um professor, a exclusão de um professor e a consulta de dados de um professor.
-3) 	A Secretária seleciona a operação desejada: Inclusão, Exclusão, Alteração ou Consulta, ou opta por finalizar o caso de uso.
-4) 	Se a Secretária desejar continuar com a gestão de professores, o caso de uso retorna ao passo 2; caso contrário o caso de uso termina.
+1) 	O Síndico solicita a gestão de vagas.
+2) 	O Sistema exibe as operações disponíveis: cadastrar vaga, editar vaga, visualizar vagas.
+3) 	O Síndico seleciona a operação desejada.
+4) 	O Sistema executa a operação selecionada.
+5) 	O Sistema exibe a tela de gestão de vagas.
 
-Fluxo Alternativo (3): Inclusão
+Fluxo Alternativo (3): Cadastrar Vaga
 
-a)	A Secretária requisita a inclusão de um professor. <br>
-b)	O Sistema apresenta uma janela solicitando o CPF do professor a ser cadastrado. <br>
-c)	A Secretária fornece o dado solicitado. <br>
-d)	O Sistema verifica se o professor já está cadastrado. Se sim, o Sistema reporta o fato e volta ao início; caso contrário, apresenta um formulário em branco para que os detalhes do professor (Código, Nome, Endereço, CEP, Estado, Cidade, Bairro, Telefone, Identidade, Sexo, Fax, CPF, Data do Cadastro e Observação) sejam incluídos. <br>
-e)	A Secretária fornece os detalhes do novo professor. <br>
-f)	O Sistema verifica a validade dos dados. Se os dados forem válidos, inclui o novo professor e a grade listando os professores cadastrados é atualizada; caso contrário, o Sistema reporta o fato, solicita novos dados e repete a verificação. <br>
+a)	O Síndico solicita o cadastro de uma nova vaga. <br>
+b)	O Sistema exibe um formulário para preencher os detalhes da vaga (número, tipo, localização, etc.). <br>
+c)	O Síndico preenche o formulário e confirma. <br>
+d)	O Sistema verifica a validade dos dados. <br>
+e)	Se os dados forem válidos, o Sistema cadastra a vaga e exibe uma mensagem de sucesso. <br>
+f)	Se os dados forem inválidos, o Sistema exibe uma mensagem de erro e solicita a correção. <br>
 
-Fluxo Alternativo (3): Remoção
+Fluxo Alternativo (3): Editar Vaga
 
-a)	A Secretária seleciona um professor e requisita ao Sistema que o remova. <br>
-b)	Se o professor pode ser removido, o Sistema realiza a remoção; caso contrário, o Sistema reporta o fato. <br>
+a)	O Síndico seleciona uma vaga para editar. <br>
+b)	O Sistema exibe os detalhes da vaga em um formulário editável. <br>
+c) O Síndico modifica os dados e confirma. <br>
+d) O Sistema verifica a validade dos dados. <br>
+e) Se os dados forem válidos, o Sistema atualiza a vaga e exibe uma mensagem de sucesso. <br>
+f) Se os dados forem inválidos, o Sistema exibe uma mensagem de erro e solicita a correção. <br>
 
-Fluxo Alternativo (3): Alteração
+Fluxo Alternativo (3): Visualizar Vagas
 
-a)	A Secretária altera um ou mais dos detalhes do professor e requisita sua atualização. <br>
-b)	O Sistema verifica a validade dos dados e, se eles forem válidos, altera os dados na lista de professores, caso contrário, o erro é reportado. <br>
+a)	O Síndico solicita a visualização das vagas. <br>
+b)	O Sistema exibe uma lista de todas as vagas cadastradas. <br>
  
-Fluxo Alternativo (3): Consulta
+#### Reservar Vaga (CSU02)
 
-a)	A Secretária opta por pesquisar pelo nome ou código e solicita a consulta sobre a lista de professores. <br>
-b)	O Sistema apresenta uma lista professores. <br>
-c)	A Secretária seleciona o professor. <br>
-d)	O Sistema apresenta os detalhes do professor no formulário de professores. <br>
+Sumário: O Morador reserva uma vaga de estacionamento disponível para uso.
 
-Pós-condições: Um professor foi inserido ou removido, seus dados foram alterados ou apresentados na tela.
+Ator Primário: Morador
+
+Pré-condições: O Morador deve estar autenticado no sistema.
+
+Fluxo Principal:
+
+1) O Morador solicita a reserva de uma vaga.
+2) O Sistema exibe as vagas disponíveis.
+3) O Morador seleciona a vaga desejada e o período de reserva.
+4) O Sistema verifica a disponibilidade da vaga no período selecionado.
+5) Se a vaga estiver disponível, o Sistema confirma a reserva.
+6) Se a vaga não estiver disponível, o Sistema informa ao morador.
+
+Fluxo Alternativo (4): Vaga não disponível
+
+a) O Sistema informa que a vaga selecionada não está disponível no período desejado. <br>
+b) O Sistema oferece opções de vagas alternativas ou horários diferentes. <br>
+c) O Morador escolhe uma nova opção ou cancela a reserva. <br>
+
+Pós-condições: A vaga é reservada para o morador no período especificado, ou a reserva é cancelada.
+
+#### Compartilhar Vaga (CSU03)
+
+Sumário: O Morador compartilha sua vaga de estacionamento com outros moradores.
+
+Ator Primário: Morador
+
+Pré-condições: O Morador deve estar autenticado no sistema.
+
+Fluxo Principal:
+
+1) O Morador indica que deseja compartilhar sua vaga.
+2) O Sistema exibe a vaga do Morador e solicita o período de disponibilidade.
+3) O Morador especifica o período (data/hora inicial e final, recorrência).
+4) O Sistema registra a disponibilidade da vaga para compartilhamento.
+
+Fluxo Alternativo (4): Especificar Restrições
+
+a) O Morador pode especificar restrições para o compartilhamento (ex: apenas para carros pequenos). <br>
+b) O Sistema registra as restrições da vaga. <br>
+
+Pós-condições: A vaga fica disponível para outros moradores no período especificado.
+
+#### Locar Vaga (CSU04)
+
+Sumário: O Morador aluga sua vaga para outro morador.
+
+Ator Primário: Morador
+
+Ator Secundário: Morador
+
+Pré-condições: O Morador deve estar autenticado no sistema e ter uma vaga cadastrada para locação. O Morador que deseja alugar também deve estar autenticado.
+
+Fluxo Principal:
+
+1) O Morador que possui a vaga a ser alugada, a cadastra no sistema com o preço e a disponibilidade.
+2) O Sistema notifica outros moradores sobre a vaga disponível para locação.
+3) Outro Morador manifesta interesse em alugar a vaga.
+4) O Sistema notifica o Morador que cadastrou a vaga sobre o interesse.
+5) O Morador que cadastrou a vaga aceita ou recusa a solicitação de locação.
+6) Se a solicitação for aceita, o Sistema registra a locação e atualiza a disponibilidade da vaga.
+
+Fluxo Alternativo (5): Solicitação Recusada
+
+a) O Morador que cadastrou a vaga recusa a solicitação de locação. <br>
+b) O Sistema notifica o Morador interessado. <br>
+c) A vaga permanece disponível para outros moradores. <br>
 
 ### 3.4.3 Diagrama de Classes 
 
