@@ -207,20 +207,22 @@ c) A vaga permanece disponível para outros moradores. <br>
 
 ### 3.4.3 Diagrama de Classes 
 
-A Figura 2 mostra o diagrama de classes do sistema. A Matrícula deve conter a identificação do funcionário responsável pelo registro, bem com os dados do aluno e turmas. Para uma disciplina podemos ter diversas turmas, mas apenas um professor responsável por ela.
+A Figura 2 apresenta o diagrama de classes do sistema, que representa as principais entidades envolvidas no Vaga Livre. O sistema permite o gerenciamento de usuários (síndicos e moradores), cadastro de condomínios e suas respectivas vagas, além de funcionalidades como locação e reserva de vagas.
 
 #### Figura 2: Diagrama de Classes do Sistema.
  
-![image](https://github.com/user-attachments/assets/abc7591a-b46f-4ea2-b8f0-c116b60eb24e)
+![diagrama sistema vaga livre](https://github.com/user-attachments/assets/547c237b-4152-4f3b-aba3-ca8773af5fc0)
+fonte: Elaboração Própria.
 
 
 ### 3.4.4 Descrições das Classes 
 
 | # | Nome | Descrição |
 |--------------------|------------------------------------|----------------------------------------|
-| 1	|	Aluno |	Cadastro de informações relativas aos alunos. |
-| 2	| Curso |	Cadastro geral de cursos de aperfeiçoamento. |
-| 3 |	Matrícula |	Cadastro de Matrículas de alunos nos cursos. |
-| 4 |	Turma |	Cadastro de turmas.
-| 5	|	Professor |	Cadastro geral de professores que ministram as disciplinas. |
-| ... |	... |	... |
+| 1	|	Usuario |	Representa os usuários do sistema, contendo dados como nome, email, senha, telefone e o tipo de usuário (síndico ou morador). |
+| 2	| Sindico |	Representa um usuário com papel de síndico, responsável por gerenciar moradores em condomínios. |
+| 3 |	Morador |	Representa o usuário que reside em um condomínio, podendo cadastrar, alugar ou reservar vagas. |
+| 4 |	Condominio |	Armazena as informações dos condomínios, incluindo nome, endereço e total de vagas. |
+| 5	|	Vaga |	Representa as vagas disponíveis em um condomínio, com dados como número, tipo, localização e disponibilidade. |
+| 6	| Locacao	| Cadastro das locações realizadas pelos moradores. Inclui data de início e fim, preço e status. |
+| 7	| Reserva	| Registro de reservas feitas pelos moradores. Contém data de início e fim, além do status da reserva. |
