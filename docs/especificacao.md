@@ -219,10 +219,10 @@ fonte: Elaboração Própria.
 
 | # | Nome | Descrição |
 |--------------------|------------------------------------|----------------------------------------|
-| 1	|	Usuario |	Representa os usuários do sistema, contendo dados como nome, email, senha, telefone e o tipo de usuário (síndico ou morador). |
-| 2	| Sindico |	Representa um usuário com papel de síndico, responsável por gerenciar moradores em condomínios. |
-| 3 |	Morador |	Representa o usuário que reside em um condomínio, podendo cadastrar, alugar ou reservar vagas. |
-| 4 |	Condominio |	Armazena as informações dos condomínios, incluindo nome, endereço e total de vagas. |
-| 5	|	Vaga |	Representa as vagas disponíveis em um condomínio, com dados como número, tipo, localização e disponibilidade. |
-| 6	| Locacao	| Cadastro das locações realizadas pelos moradores. Inclui data de início e fim, preço e status. |
-| 7	| Reserva	| Registro de reservas feitas pelos moradores. Contém data de início e fim, além do status da reserva. |
+| 1	|	Condominio |	Representa um condomínio, contendo informações como nome e endereço. Cada condomínio pode ter vários usuários associados. |
+| 2	| Usuario |	Classe base para os perfis de Morador e Síndico. Armazena informações comuns como nome, email, senha e telefone. |
+| 3 |	Morador |	Subclasse de Usuario. Pode cadastrar vagas, disponibilizar vagas para reserva e solicitar reservas em vagas de outros moradores. |
+| 4 |	Síndico |	Subclasse de Usuario. Possui permissões administrativas como aprovação ou rejeição de reservas e gestão de usuários. |
+| 5	|	Vaga |	Representa uma vaga de estacionamento pertencente a um morador. Pode ser disponibilizada para uso por outros moradores. |
+| 6	| Disponibilidade	| Representa um intervalo de tempo em que uma vaga estará disponível para reserva, junto com seu preço. |
+| 7	| Reserva	| Representa a solicitação de um morador para utilizar uma vaga disponível. Possui status que indica se foi aceita, rejeitada ou está pendente. |
