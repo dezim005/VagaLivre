@@ -87,7 +87,7 @@ O diagrama de casos de uso ilustra as interações entre os atores (moradores e 
 
 #### Figura 1: Diagrama de Casos de Uso do Sistema.
 
-![Diagrama de Caso de Uso](https://github.com/user-attachments/assets/1da59eef-91c6-48ef-9a8e-03f1663eeb35)
+![Diagrama em branco - Página 1 (11)](https://github.com/user-attachments/assets/871a5a9f-08ce-4c12-a2e2-48914db33633)
 fonte: Elaboração Própria.
  
 ### 3.4.2 Descrições de Casos de Uso
