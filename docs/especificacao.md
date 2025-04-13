@@ -211,7 +211,7 @@ A Figura 2 apresenta o diagrama de classes do sistema, que representa as princip
 
 #### Figura 2: Diagrama de Classes do Sistema.
  
-![diagrama sistema vaga livre](https://github.com/user-attachments/assets/547c237b-4152-4f3b-aba3-ca8773af5fc0)
+![Diagrama em branco - Página 1 (9)](https://github.com/user-attachments/assets/0307dd11-7658-4bd1-92da-4eaaacd86e4e)
 fonte: Elaboração Própria.
 
 
