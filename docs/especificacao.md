@@ -92,118 +92,101 @@ fonte: Elaboração Própria.
  
 ### 3.4.2 Descrições de Casos de Uso
 
-Cada caso de uso deve ter a sua descrição representada nesta seção. Exemplo:
-
-#### Gerenciar Vagas (CSU01)
-
-Sumário: O Síndico gerencia as vagas do condomínio, incluindo cadastro, edição e visualização.
-
-Ator Primário: Síndico.
-
-Pré-condições: O Síndico deve estar autenticado no sistema.
-
-Fluxo Principal:
-
-1) 	O Síndico solicita a gestão de vagas.
-2) 	O Sistema exibe as operações disponíveis: cadastrar vaga, editar vaga, visualizar vagas.
-3) 	O Síndico seleciona a operação desejada.
-4) 	O Sistema executa a operação selecionada.
-5) 	O Sistema exibe a tela de gestão de vagas.
-
-Fluxo Alternativo (3): Cadastrar Vaga
-
-a)	O Síndico solicita o cadastro de uma nova vaga. <br>
-b)	O Sistema exibe um formulário para preencher os detalhes da vaga (número, tipo, localização, etc.). <br>
-c)	O Síndico preenche o formulário e confirma. <br>
-d)	O Sistema verifica a validade dos dados. <br>
-e)	Se os dados forem válidos, o Sistema cadastra a vaga e exibe uma mensagem de sucesso. <br>
-f)	Se os dados forem inválidos, o Sistema exibe uma mensagem de erro e solicita a correção. <br>
-
-Fluxo Alternativo (3): Editar Vaga
-
-a)	O Síndico seleciona uma vaga para editar. <br>
-b)	O Sistema exibe os detalhes da vaga em um formulário editável. <br>
-c) O Síndico modifica os dados e confirma. <br>
-d) O Sistema verifica a validade dos dados. <br>
-e) Se os dados forem válidos, o Sistema atualiza a vaga e exibe uma mensagem de sucesso. <br>
-f) Se os dados forem inválidos, o Sistema exibe uma mensagem de erro e solicita a correção. <br>
-
-Fluxo Alternativo (3): Visualizar Vagas
-
-a)	O Síndico solicita a visualização das vagas. <br>
-b)	O Sistema exibe uma lista de todas as vagas cadastradas. <br>
- 
-#### Reservar Vaga (CSU02)
-
-Sumário: O Morador reserva uma vaga de estacionamento disponível para uso.
-
+### CSU01 – Cadastrar vaga
+Sumário: Permite que o Morador cadastre uma vaga sua no sistema, informando os dados básicos da vaga.
 Ator Primário: Morador
-
-Pré-condições: O Morador deve estar autenticado no sistema.
-
+Pré-condições: O Morador deve estar autenticado.
 Fluxo Principal:
+ 1. O Morador acessa a funcionalidade de cadastro de vaga.
+ 2. O Sistema exibe um formulário para preenchimento.
+ 3. O Morador informa os dados da vaga (ex: código, descrição, localização).
+ 4. O Sistema valida os dados e salva a vaga.
+ 5. O Sistema exibe uma mensagem de sucesso.
+Fluxos Alternativos:
+ 4a. Dados inválidos: o sistema exibe mensagem de erro e solicita correção.
 
-1) O Morador solicita a reserva de uma vaga.
-2) O Sistema exibe as vagas disponíveis.
-3) O Morador seleciona a vaga desejada e o período de reserva.
-4) O Sistema verifica a disponibilidade da vaga no período selecionado.
-5) Se a vaga estiver disponível, o Sistema confirma a reserva.
-6) Se a vaga não estiver disponível, o Sistema informa ao morador.
-
-Fluxo Alternativo (4): Vaga não disponível
-
-a) O Sistema informa que a vaga selecionada não está disponível no período desejado. <br>
-b) O Sistema oferece opções de vagas alternativas ou horários diferentes. <br>
-c) O Morador escolhe uma nova opção ou cancela a reserva. <br>
-
-Pós-condições: A vaga é reservada para o morador no período especificado, ou a reserva é cancelada.
-
-#### Compartilhar Vaga (CSU03)
-
-Sumário: O Morador compartilha sua vaga de estacionamento com outros moradores.
-
+### CSU02 – Cadastrar disponibilidade de vaga
+Sumário: Permite que o Morador informe os períodos em que sua vaga estará disponível para reserva.
 Ator Primário: Morador
-
-Pré-condições: O Morador deve estar autenticado no sistema.
-
+Pré-condições: Morador autenticado e com ao menos uma vaga cadastrada.
 Fluxo Principal:
+ 1. O Morador seleciona a vaga para definir disponibilidade.
+ 2. O Sistema exibe o formulário com data inicial, final e preço.
+ 3. O Morador preenche os dados e confirma.
+ 4. O Sistema valida e salva a disponibilidade.
+Fluxos Alternativos:
+ 1a. O Morador ainda não cadastrou vaga: sistema redireciona para Cadastrar Vaga.
 
-1) O Morador indica que deseja compartilhar sua vaga.
-2) O Sistema exibe a vaga do Morador e solicita o período de disponibilidade.
-3) O Morador especifica o período (data/hora inicial e final, recorrência).
-4) O Sistema registra a disponibilidade da vaga para compartilhamento.
-
-Fluxo Alternativo (4): Especificar Restrições
-
-a) O Morador pode especificar restrições para o compartilhamento (ex: apenas para carros pequenos). <br>
-b) O Sistema registra as restrições da vaga. <br>
-
-Pós-condições: A vaga fica disponível para outros moradores no período especificado.
-
-#### Locar Vaga (CSU04)
-
-Sumário: O Morador aluga sua vaga para outro morador.
-
+### CSU03 – Visualizar vagas disponíveis
+Sumário: Permite que o Morador veja as vagas disponíveis para reserva no condomínio.
 Ator Primário: Morador
-
-Ator Secundário: Morador
-
-Pré-condições: O Morador deve estar autenticado no sistema e ter uma vaga cadastrada para locação. O Morador que deseja alugar também deve estar autenticado.
-
+Pré-condições: Morador autenticado.
 Fluxo Principal:
+ 1. O Morador acessa o menu de visualização de vagas.
+ 2. O Sistema exibe uma lista de vagas disponíveis com filtros por data e preço.
 
-1) O Morador que possui a vaga a ser alugada, a cadastra no sistema com o preço e a disponibilidade.
-2) O Sistema notifica outros moradores sobre a vaga disponível para locação.
-3) Outro Morador manifesta interesse em alugar a vaga.
-4) O Sistema notifica o Morador que cadastrou a vaga sobre o interesse.
-5) O Morador que cadastrou a vaga aceita ou recusa a solicitação de locação.
-6) Se a solicitação for aceita, o Sistema registra a locação e atualiza a disponibilidade da vaga.
+### CSU04 – Fazer reserva
+Sumário: Permite que o Morador realize a reserva de uma vaga disponível.
+Ator Primário: Morador
+Pré-condições: Morador autenticado.
+Fluxo Principal:
+ 1. O Morador acessa a opção de Visualizar vagas disponíveis.
+ 2. O Morador escolhe uma vaga e clica em "Reservar".
+ 3. O Sistema registra a reserva e exibe mensagem de sucesso.
+ 4. Inclusões: Inclui Visualizar vagas disponíveis
 
-Fluxo Alternativo (5): Solicitação Recusada
+### CSU05 – Cancelar reserva
+Sumário: Permite ao Morador cancelar uma reserva que tenha feito anteriormente.
+Ator Primário: Morador
+Pré-condições: Morador autenticado com reserva ativa.
+Fluxo Principal:
+ 1. O Morador acessa Visualizar suas reservas.
+ 2. O Morador seleciona a reserva e clica em "Cancelar".
+ 3. O Sistema atualiza o status e confirma o cancelamento.
+Inclusões: Inclui Visualizar suas reservas
 
-a) O Morador que cadastrou a vaga recusa a solicitação de locação. <br>
-b) O Sistema notifica o Morador interessado. <br>
-c) A vaga permanece disponível para outros moradores. <br>
+### CSU06 – Visualizar suas reservas
+Sumário: Permite que o Morador visualize todas as reservas feitas por ele.
+Ator Primário: Morador
+Pré-condições: Morador autenticado.
+Fluxo Principal:
+ 1. O Morador acessa o menu de reservas.
+ 2. O Sistema exibe a lista com detalhes de cada reserva.
+
+### CSU07 – Visualizar suas vagas
+Sumário: Permite que o Morador veja a lista de vagas cadastradas por ele.
+Ator Primário: Morador
+Pré-condições: Morador autenticado.
+Fluxo Principal:
+ 1. O Morador acessa o menu de “Minhas Vagas”.
+ 2. O Sistema exibe a lista de vagas cadastradas pelo usuário.
+
+### CSU08 – Cadastrar condomínio
+Sumário: Permite que o Síndico cadastre um novo condomínio no sistema.
+Ator Primário: Síndico
+Pré-condições: Síndico autenticado.
+Fluxo Principal:
+ 1. O Síndico acessa a opção de cadastro de condomínio.
+ 2. O Sistema exibe o formulário.
+ 3. O Síndico preenche os dados e confirma.
+ 4. O Sistema valida e salva o novo condomínio.
+
+### CSU09 – Gerenciar moradores
+Sumário: Permite que o Síndico aprove ou remova moradores do condomínio.
+Ator Primário: Síndico
+Pré-condições: Síndico autenticado.
+Fluxo Principal:
+ 1. O Síndico acessa o menu de moradores.
+ 2. O Sistema exibe a lista de moradores com opções de aprovação ou exclusão.
+ 3. O Síndico executa a ação desejada.
+
+### CSU10 – Visualizar todas as reservas do condomínio
+Sumário: Permite que o Síndico acompanhe todas as reservas feitas dentro do seu condomínio.
+Ator Primário: Síndico
+Pré-condições: Síndico autenticado.
+Fluxo Principal:
+ 1. O Síndico acessa o menu de reservas.
+ 2. O Sistema exibe a lista de todas as reservas do condomínio.
 
 ### 3.4.3 Diagrama de Classes 
 
