@@ -25,10 +25,13 @@ Mapa da Empatia é um material utilizado para conhecer melhor o seu cliente. A p
 ![mapa da empatia - João Carlos (1)](https://github.com/user-attachments/assets/07218845-113f-4f41-aca8-42a09ae5287a)
 
 ### Persona 2 - Ana Luiza
+![mapa da empatia - Ana Luiza](https://github.com/user-attachments/assets/03be2f77-6a65-4e31-b8cb-4b76f434daa7)
 
 ### Persona 3 - Ricardo Souza
 
+
 ### Persona 4 - Mariana Lopes
+
 
 ### Persona 5 - Carlos Batista
 
