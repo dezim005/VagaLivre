@@ -8,7 +8,7 @@ Nesta seção você deve detalhar as personas do seu projeto. Deve-se documentar
 ### Persona 2 - Ana Luiza
 ![Captura de tela 2025-04-27 184155](https://github.com/user-attachments/assets/aec20756-7de8-4a3a-99c7-9f0e4585e2a9)
 
-### Persona 4 - Mariana Lopes
+### Persona 3 - Mariana Lopes
 ![Captura de tela 2025-04-27 184210](https://github.com/user-attachments/assets/0f0b7d4f-291e-470a-8c56-102e03a196ed)
 
 
@@ -22,7 +22,7 @@ Mapa da Empatia é um material utilizado para conhecer melhor o seu cliente. A p
 ### Persona 2 - Ana Luiza
 ![mapa da empatia - Ana Luiza](https://github.com/user-attachments/assets/03be2f77-6a65-4e31-b8cb-4b76f434daa7)
 
-### Persona 4 - Mariana Lopes
+### Persona 3 - Mariana Lopes
 ![mapa da empatia - Mariana Lopes](https://github.com/user-attachments/assets/a657c265-6af7-4347-a9de-283ea574dbc8)
 
 
