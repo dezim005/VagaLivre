@@ -86,8 +86,7 @@ O Vaga Livre não se responsabiliza por:
 O diagrama de casos de uso ilustra as interações entre os atores (moradores e síndicos) e o sistema Vaga Livre.
 
 #### Figura 1: Diagrama de Casos de Uso do Sistema.
-
-![Diagrama em branco - Página 1 (11)](https://github.com/user-attachments/assets/871a5a9f-08ce-4c12-a2e2-48914db33633)
+![Sem título](https://github.com/user-attachments/assets/e2e274aa-4861-40cc-8c19-08fedee0f85a)
 fonte: Elaboração Própria.
  
 ### 3.4.2 Descrições de Casos de Uso
@@ -105,17 +104,17 @@ Fluxo Principal:
 Fluxos Alternativos:
  4a. Dados inválidos: o sistema exibe mensagem de erro e solicita correção.
 
-### CSU02 – Cadastrar disponibilidade de vaga
-Sumário: Permite que o Morador informe os períodos em que sua vaga estará disponível para reserva.
+### CSU02 – Alterar Vaga
+Sumário: Permite que o Morador modifique os detalhes de uma vaga previamente cadastrada, como descrição, código e/ou definir ou alterar os períodos de disponibilidade para reserva.
 Ator Primário: Morador
 Pré-condições: Morador autenticado e com ao menos uma vaga cadastrada.
 Fluxo Principal:
- 1. O Morador seleciona a vaga para definir disponibilidade.
- 2. O Sistema exibe o formulário com data inicial, final e preço.
- 3. O Morador preenche os dados e confirma.
+ 1. O Morador seleciona a vaga que deseja alterar.
+ 2. O Sistema exibe um formulário contendo os detalhes atuais da vaga (descrição, código, etc.) e as opções para modificar a disponibilidade (data inicial, final, preço).
+ 3. O Morador modifica os campos desejados e confirma as alterações.
  4. O Sistema valida e salva a disponibilidade.
 Fluxos Alternativos:
- 1a. O Morador ainda não cadastrou vaga: sistema redireciona para Cadastrar Vaga.
+ 1a. O Morador não possui vagas cadastradas: O Sistema informa que o morador não tem vagas para alterar e encerra o caso de uso.
 
 ### CSU03 – Visualizar vagas disponíveis
 Sumário: Permite que o Morador veja as vagas disponíveis para reserva no condomínio.
@@ -194,7 +193,7 @@ A Figura 2 apresenta o diagrama de classes do sistema, que representa as princip
 
 #### Figura 2: Diagrama de Classes do Sistema.
  
-![Diagrama em branco - Página 1 (9)](https://github.com/user-attachments/assets/0307dd11-7658-4bd1-92da-4eaaacd86e4e)
+![Untitled Diagram (2)](https://github.com/user-attachments/assets/915c40f1-255c-4968-9747-cf3f34b9f293)
 fonte: Elaboração Própria.
 
 
