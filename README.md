@@ -11,10 +11,7 @@ Este projeto busca evidenciar quais são os efeitos de um sistema de informaçã
 ## Integrantes
 
 * Andre de Sousa Lopes
-* Carolina Aguiar Figueiredo Pereira
 * Giovanny Lisboa
-* Ivan Abduch
-* Pedro Araujo Gonçalves de Faria
 * Roberta Alves Lima
 
 ## Orientador
