@@ -1,21 +1,15 @@
 # 5. PLANO DE TESTES DE SOFTWARE
-   
-Nesta etapa devem ser realizados dois tipos de avaliação: por observação de sessão de uso (teste com usuários) e por inspeção (avaliação heurística, realizada pelos especialistas em usabilidade). Foram disponibilizados em "Material de Apoio" modelos para o registro dos testes que deverão ser realizados da seguinte maneira:
-•	Na avaliação heurística, cada integrante do grupo deverá preencher a planilha correspondente ao teste (arquivo Avaliação_Heurística.xlsx). Ao final, os resultados deverão ser compilados em arquivo único de mesmo formato.
-•	Na avaliação por observação de sessão de uso, deverão ser definidas tarefas em quantidade igual ao número de integrantes do grupo (ex.: grupo com 5 integrantes, 5 tarefas) e documentadas no relatório de testes com usuário (arquivo Relatório_de_Testes_com_Usuário.docx). Cada integrante do grupo deverá realizar o teste com um usuário distinto (ex.: grupo com 5 integrantes, 5 usuários deverão ser escolhidos, um por cada membro, para a realização dos testes).
 
-Ao final, os relatórios gerados por cada membro deverão ser disponibilizados aqui, juntamente com a planilha consolidada da avaliação heurística.
+Nesta etapa, serão descritas as atividades de testes de software realizadas com o objetivo de avaliar a usabilidade e a eficácia da interface desenvolvida. Para garantir uma análise abrangente e diversificada, cada integrante do grupo realizou duas abordagens complementares: uma avaliação por inspeção (avaliação heurística) e uma avaliação por observação de sessão de uso (teste com usuário). A avaliação heurística consistiu na aplicação de um conjunto de princípios de usabilidade (heurísticas), para a identificação de problemas de interface de forma sistemática e individual por cada membro do grupo. Já o teste com usuário foram conduzidos de maneira prática, onde cada integrante selecionou um voluntário para utilizar o sistema em situações reais ou simuladas, observando comportamentos, dificuldades e coletando impressões qualitativas. A combinação dessas duas abordagens fornece uma visão mais completa dos pontos críticos e potenciais melhorias do sistema, contribuindo para o refinamento da solução proposta.
 
-Material de apoio para esta etapa:
+Os arquivos individuais de cada integrante do grupo, assim como a planilha das avaliações heurísticas compilada se encontram anexados abaixo:
+
+1) André de Sousa Lopes - avaliação heurística e teste com usuário:
 
 
-[Avaliação_Heurística.xlsx](https://github.com/user-attachments/files/16501461/Avaliacao_Heuristica.xlsx) 
-
-[Relatório_de_Testes_com_Usuário.docx](https://github.com/user-attachments/files/16501456/Relatorio_de_Testes_com_Usuario.docx)
-
-[Relatório_de_Testes_com_Usuário_exemplo.docx](https://github.com/user-attachments/files/16501459/Relatorio_de_Testes_com_Usuario_exemplo.docx)
+2) Giovanny Lisboa - avaliação heurística e teste com usuário:
 
 
-
-Avaliaçao Heurística e teste de usuário - Roberta Alves Lima:
+3) Roberta Alves Lima - avaliação heurística e teste com usuário:
 [Etapa 4 - Roberta Alves Lima.zip](https://github.com/user-attachments/files/20747535/Etapa.4.-.Roberta.Alves.Lima.zip)
+
