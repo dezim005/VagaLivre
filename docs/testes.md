@@ -15,4 +15,4 @@ Os arquivos individuais de cada integrante do grupo, assim como a planilha das a
 [Etapa 4 - Roberta Alves Lima.zip](https://github.com/user-attachments/files/20747535/Etapa.4.-.Roberta.Alves.Lima.zip)
 
 
-4) Avaliações heurísticas compiladas:
+4) Avaliações Heurísticas Compiladas:
