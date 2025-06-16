@@ -17,4 +17,4 @@ Os arquivos com os resultados individuais e a compilação das avaliações heur
 
 
 4) Avaliações Heurísticas Compiladas:
-
+[Avaliação Heurística - Compilado.xlsx](https://github.com/user-attachments/files/20748715/Avaliacao.Heuristica.-.Compilado.xlsx)
