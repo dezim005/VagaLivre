@@ -9,6 +9,7 @@ Os arquivos com os resultados individuais e a compilação das avaliações heur
 
 
 2) Giovanny Lisboa - Avaliação Heurística e Teste com Usuário:
+[Etapa 4 - Giovanny Batistela Lisboa.zip](https://github.com/user-attachments/files/20748632/Etapa.4.-.Giovanny.Batistela.Lisboa.zip)
 
 
 3) Roberta Alves Lima - Avaliação Heurística e Teste com Usuário:
@@ -16,3 +17,4 @@ Os arquivos com os resultados individuais e a compilação das avaliações heur
 
 
 4) Avaliações Heurísticas Compiladas:
+
